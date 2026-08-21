@@ -1,0 +1,85 @@
+# ==========================================
+# VitaDetect - .gitignore
+# ==========================================
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/venv/
+server/.venv/
+venv/
+.venv/
+env/
+ENV/
+
+# Production & Build outputs
+dist/
+client/dist/
+build/
+.cache/
+.vite/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+client/.env
+client/.env*.local
+server/.env
+server/.env*.local
+!.env.example
+!client/.env.example
+!server/.env.example
+
+# SSL Certificates and Keys
+certs/
+client/certs/
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+# Python artifacts & Caching
+__pycache__/
+server/__pycache__/
+server/**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Heavy Machine Learning Models / Weights (>100MB GitHub limit)
+server/models/best_model.keras
+*.h5
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# User Uploads & Media (Preserve directory structure with .gitkeep)
+server/uploads/*
+!server/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & Editor Files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
