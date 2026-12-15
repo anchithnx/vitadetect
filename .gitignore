@@ -1,0 +1,18 @@
+# Frontend
+client/node_modules/
+client/dist/
+client/.env
+
+# Backend
+server/__pycache__/
+server/**/__pycache__/
+server/venv/
+server/.venv/
+server/uploads/*
+!server/uploads/.gitkeep
+server/.env
+
+# OS
+.DS_Store
+
+server/models/best_model.keras

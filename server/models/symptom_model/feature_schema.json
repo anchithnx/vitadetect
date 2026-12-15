@@ -1,0 +1,33 @@
+{
+  "categorical": [
+    "gender",
+    "smoking_status",
+    "alcohol_consumption",
+    "exercise_level",
+    "diet_type",
+    "sun_exposure",
+    "income_level",
+    "latitude_region"
+  ],
+  "numeric": [
+    "age",
+    "bmi"
+  ],
+  "symptom_flags": [
+    "has_night_blindness",
+    "has_fatigue",
+    "has_bleeding_gums",
+    "has_bone_pain",
+    "has_muscle_weakness",
+    "has_numbness_tingling",
+    "has_memory_problems",
+    "has_pale_skin"
+  ],
+  "class_names": [
+    "Normal",
+    "Vitamin A deficiency",
+    "Vitamin B-12 deficiency",
+    "Vitamin C deficiency",
+    "Vitamin D deficiency"
+  ]
+}
